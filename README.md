@@ -15,4 +15,4 @@ On the untouched official SentNoB test set (1,586 rows), **`S4` (confidence-only
 - `results.json`: Exact saved configuration, audit counts, tuning summaries, calibration stats, and per-run/aggregated metrics.
 - `predictions/`: Test-set probability CSVs for all 13 evaluated runs (`teacher_seed42.csv` + `{S1,S2,S3,S4}_seed{42,43,44}.csv`).
 - `figures/`: Five summary and diagnostic plots embedded in `REPORT.md`.
-- `src/`: Modular Python reference scripts (`data.py`, `losses.py`, `models.py`, `experiment.py`) matching the core cleaning, loss, and distillation logic used in the notebook.
+- `src/`: Earlier modular Python prototype (`data.py`, `losses.py`, `models.py`, `experiment.py`); note that `sentnob_distillation.ipynb` is the authoritative, executed Kaggle pipeline that produced `results.json` (adding Val-only LR checks, bias/LayerNorm weight-decay exclusion, non-top asymmetry stats, paired deltas, and plots).
