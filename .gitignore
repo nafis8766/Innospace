@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Never upload raw or cleaned dataset files or model checkpoints
+data/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+Train.csv
+Val.csv
+Test.csv
+cleaned_*.csv
+
+# Local logs / scratch
+logs/
+*.log
+.DS_Store
+Thumbs.db
